@@ -1,0 +1,36 @@
+{
+  "_comment": "任务配置。当前只启用 open_close_test，用于验证最小闭环。",
+  "open_close_test": {
+    "enabled": true,
+    "priority": 10,
+    "cooldown_sec": 3,
+    "max_retry": 1,
+    "open_wait_sec": 3.0,
+    "esc_close_times": 3,
+    "use_home": true
+  },
+  "collect_resource": {
+    "enabled": false,
+    "priority": 8,
+    "cooldown_sec": 180,
+    "max_retry": 2
+  },
+  "claim_reward": {
+    "enabled": false,
+    "priority": 6,
+    "cooldown_sec": 600,
+    "max_retry": 1
+  },
+  "training": {
+    "enabled": false,
+    "priority": 5,
+    "cooldown_sec": 900,
+    "max_retry": 2
+  },
+  "gather_resource": {
+    "enabled": false,
+    "priority": 4,
+    "cooldown_sec": 1800,
+    "max_retry": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "_comment": "Windows 模拟器窗口配置。当前按精确标题查找 BlueStacks。",
+  "window_title_exact": "BlueStacks App Player",
+  "output_idx": 0,
+  "target_fps": 30,
+  "make_fullscreen_by_f11": false,
+  "stop_after_task": true
+}

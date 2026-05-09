@@ -1,0 +1,205 @@
+2026-05-09 17:34:57,474 | INFO | logger initialized: C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\runtime_20260509_173457.log
+2026-05-09 17:34:57,476 | INFO | [WINDOW] found hwnd=333930, title=BlueStacks App Player
+2026-05-09 17:34:57,977 | INFO | [WINDOW] client region=(212, 216, 2183, 1347), size=1971x1131
+2026-05-09 17:34:57,978 | INFO | [TEMPLATE] loaded wechat_icon: C:\Users\hppav\Desktop\rok_code\rok_auto_v2\assets/templates/wechat_icon.png
+2026-05-09 17:34:57,979 | INFO | [TEMPLATE] loaded wechat_inside: C:\Users\hppav\Desktop\rok_code\rok_auto_v2\assets/templates/wechat_inside.png
+2026-05-09 17:34:57,981 | INFO | [GLOBAL] state=INIT
+2026-05-09 17:34:57,981 | INFO | [GLOBAL] state=START_CAPTURE
+2026-05-09 17:34:58,101 | INFO | [CAPTURE] dxcam started region=(212, 216, 2183, 1347), fps=30
+2026-05-09 17:34:58,101 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:34:58,280 | INFO | [TEMPLATE] wechat_icon best_score=0.641, threshold=0.780
+2026-05-09 17:34:58,405 | INFO | [TEMPLATE] wechat_inside best_score=0.161, threshold=0.780
+2026-05-09 17:34:58,406 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:34:58,406 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:34:58,406 | INFO | [GLOBAL] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:34:58,407 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:34:58,407 | INFO | [SCHEDULER] selected task=open_close_test
+2026-05-09 17:34:58,407 | INFO | [GLOBAL] state=RUN_TASK
+2026-05-09 17:34:58,407 | INFO | [TASK:open_close_test] state=PRECHECK
+2026-05-09 17:34:58,407 | INFO | [TASK:open_close_test] result=SUCCESS, msg=precheck passed
+2026-05-09 17:34:58,407 | INFO | [TASK:open_close_test] state=NAVIGATE
+2026-05-09 17:34:58,530 | INFO | [TEMPLATE] wechat_icon best_score=0.549, threshold=0.780
+2026-05-09 17:34:58,662 | INFO | [TEMPLATE] wechat_inside best_score=1.000, threshold=0.780
+2026-05-09 17:34:58,663 | INFO | [RECOGNIZER] scene=APP_OPEN, conf=1.000, elements=['wechat_inside:1.00']
+2026-05-09 17:34:58,680 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173458_wechat_icon_not_found.png
+2026-05-09 17:34:58,680 | INFO | [TASK:open_close_test] result=RETRY, msg=wechat_icon not found
+2026-05-09 17:34:58,680 | INFO | [TASK:open_close_test] state=RETRY
+2026-05-09 17:34:58,681 | WARNING | [TASK:open_close_test] retry 1/1: wechat_icon not found
+2026-05-09 17:34:58,700 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173458_open_close_test_retry_1.png
+2026-05-09 17:34:58,702 | INFO | [TASK:open_close_test] result=SUCCESS, msg=retry from NAVIGATE
+2026-05-09 17:34:58,702 | INFO | [TASK:open_close_test] state=NAVIGATE
+2026-05-09 17:34:58,897 | INFO | [TEMPLATE] wechat_icon best_score=0.549, threshold=0.780
+2026-05-09 17:34:59,079 | INFO | [TEMPLATE] wechat_inside best_score=0.871, threshold=0.780
+2026-05-09 17:34:59,080 | INFO | [RECOGNIZER] scene=APP_OPEN, conf=0.871, elements=['wechat_inside:0.87']
+2026-05-09 17:34:59,102 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173459_wechat_icon_not_found.png
+2026-05-09 17:34:59,102 | INFO | [TASK:open_close_test] result=RETRY, msg=wechat_icon not found
+2026-05-09 17:34:59,102 | INFO | [TASK:open_close_test] state=RETRY
+2026-05-09 17:34:59,102 | WARNING | [TASK:open_close_test] retry 2/1: wechat_icon not found
+2026-05-09 17:34:59,121 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173459_open_close_test_retry_2.png
+2026-05-09 17:34:59,122 | INFO | [TASK:open_close_test] result=FATAL, msg=max retry exceeded: wechat_icon not found
+2026-05-09 17:34:59,122 | INFO | [TASK:open_close_test] state=FAILED
+2026-05-09 17:34:59,122 | INFO | [TASK:open_close_test] finished=FAILED
+2026-05-09 17:34:59,122 | INFO | [GLOBAL] task=open_close_test, result=FAILED
+2026-05-09 17:34:59,122 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:34:59,303 | INFO | [TEMPLATE] wechat_icon best_score=0.549, threshold=0.780
+2026-05-09 17:34:59,450 | INFO | [TEMPLATE] wechat_inside best_score=0.814, threshold=0.780
+2026-05-09 17:34:59,452 | INFO | [RECOGNIZER] scene=APP_OPEN, conf=0.814, elements=['wechat_inside:0.81']
+2026-05-09 17:34:59,452 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:34:59,452 | INFO | [GLOBAL] scene=APP_OPEN, conf=0.814, elements=['wechat_inside']
+2026-05-09 17:34:59,453 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:34:59,453 | INFO | [GLOBAL] state=IDLE
+2026-05-09 17:34:59,453 | INFO | [ACTION] wait 2.00s reason=global idle
+2026-05-09 17:35:01,454 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:01,613 | INFO | [TEMPLATE] wechat_icon best_score=0.413, threshold=0.780
+2026-05-09 17:35:01,734 | INFO | [TEMPLATE] wechat_inside best_score=0.382, threshold=0.780
+2026-05-09 17:35:01,736 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:01,736 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:01,736 | INFO | [GLOBAL] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:01,737 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:01,737 | INFO | [GLOBAL] state=IDLE
+2026-05-09 17:35:01,737 | INFO | [ACTION] wait 2.00s reason=global idle
+2026-05-09 17:35:03,737 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:03,907 | INFO | [TEMPLATE] wechat_icon best_score=0.628, threshold=0.780
+2026-05-09 17:35:04,056 | INFO | [TEMPLATE] wechat_inside best_score=0.149, threshold=0.780
+2026-05-09 17:35:04,056 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:04,057 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:04,057 | INFO | [GLOBAL] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:04,057 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:04,057 | INFO | [SCHEDULER] selected task=open_close_test
+2026-05-09 17:35:04,058 | INFO | [GLOBAL] state=RUN_TASK
+2026-05-09 17:35:04,058 | INFO | [TASK:open_close_test] state=PRECHECK
+2026-05-09 17:35:04,058 | INFO | [TASK:open_close_test] result=SUCCESS, msg=precheck passed
+2026-05-09 17:35:04,058 | INFO | [TASK:open_close_test] state=NAVIGATE
+2026-05-09 17:35:04,227 | INFO | [TEMPLATE] wechat_icon best_score=0.628, threshold=0.780
+2026-05-09 17:35:04,367 | INFO | [TEMPLATE] wechat_inside best_score=0.149, threshold=0.780
+2026-05-09 17:35:04,368 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:04,415 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173504_wechat_icon_not_found.png
+2026-05-09 17:35:04,415 | INFO | [TASK:open_close_test] result=RETRY, msg=wechat_icon not found
+2026-05-09 17:35:04,415 | INFO | [TASK:open_close_test] state=RETRY
+2026-05-09 17:35:04,415 | WARNING | [TASK:open_close_test] retry 1/1: wechat_icon not found
+2026-05-09 17:35:04,463 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173504_open_close_test_retry_1.png
+2026-05-09 17:35:04,463 | INFO | [TASK:open_close_test] result=SUCCESS, msg=retry from NAVIGATE
+2026-05-09 17:35:04,463 | INFO | [TASK:open_close_test] state=NAVIGATE
+2026-05-09 17:35:04,610 | INFO | [TEMPLATE] wechat_icon best_score=0.628, threshold=0.780
+2026-05-09 17:35:04,727 | INFO | [TEMPLATE] wechat_inside best_score=0.149, threshold=0.780
+2026-05-09 17:35:04,728 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:04,776 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173504_wechat_icon_not_found.png
+2026-05-09 17:35:04,776 | INFO | [TASK:open_close_test] result=RETRY, msg=wechat_icon not found
+2026-05-09 17:35:04,776 | INFO | [TASK:open_close_test] state=RETRY
+2026-05-09 17:35:04,776 | WARNING | [TASK:open_close_test] retry 2/1: wechat_icon not found
+2026-05-09 17:35:04,831 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173504_open_close_test_retry_2.png
+2026-05-09 17:35:04,831 | INFO | [TASK:open_close_test] result=FATAL, msg=max retry exceeded: wechat_icon not found
+2026-05-09 17:35:04,832 | INFO | [TASK:open_close_test] state=FAILED
+2026-05-09 17:35:04,832 | INFO | [TASK:open_close_test] finished=FAILED
+2026-05-09 17:35:04,832 | INFO | [GLOBAL] task=open_close_test, result=FAILED
+2026-05-09 17:35:04,833 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:04,982 | INFO | [TEMPLATE] wechat_icon best_score=0.628, threshold=0.780
+2026-05-09 17:35:05,113 | INFO | [TEMPLATE] wechat_inside best_score=0.149, threshold=0.780
+2026-05-09 17:35:05,114 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:05,115 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:05,115 | INFO | [GLOBAL] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:05,115 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:05,116 | INFO | [GLOBAL] state=IDLE
+2026-05-09 17:35:05,116 | INFO | [ACTION] wait 2.00s reason=global idle
+2026-05-09 17:35:07,117 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:07,249 | INFO | [TEMPLATE] wechat_icon best_score=0.384, threshold=0.780
+2026-05-09 17:35:07,369 | INFO | [TEMPLATE] wechat_inside best_score=0.183, threshold=0.780
+2026-05-09 17:35:07,370 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:07,370 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:07,371 | INFO | [GLOBAL] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:07,371 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:07,371 | INFO | [GLOBAL] state=IDLE
+2026-05-09 17:35:07,371 | INFO | [ACTION] wait 2.00s reason=global idle
+2026-05-09 17:35:09,372 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:09,487 | INFO | [TEMPLATE] wechat_icon best_score=0.657, threshold=0.780
+2026-05-09 17:35:09,602 | INFO | [TEMPLATE] wechat_inside best_score=0.147, threshold=0.780
+2026-05-09 17:35:09,603 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:09,604 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:09,604 | INFO | [GLOBAL] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:09,605 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:09,605 | INFO | [SCHEDULER] selected task=open_close_test
+2026-05-09 17:35:09,605 | INFO | [GLOBAL] state=RUN_TASK
+2026-05-09 17:35:09,605 | INFO | [TASK:open_close_test] state=PRECHECK
+2026-05-09 17:35:09,605 | INFO | [TASK:open_close_test] result=SUCCESS, msg=precheck passed
+2026-05-09 17:35:09,606 | INFO | [TASK:open_close_test] state=NAVIGATE
+2026-05-09 17:35:09,722 | INFO | [TEMPLATE] wechat_icon best_score=0.613, threshold=0.780
+2026-05-09 17:35:09,842 | INFO | [TEMPLATE] wechat_inside best_score=0.119, threshold=0.780
+2026-05-09 17:35:09,843 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:09,864 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173509_wechat_icon_not_found.png
+2026-05-09 17:35:09,864 | INFO | [TASK:open_close_test] result=RETRY, msg=wechat_icon not found
+2026-05-09 17:35:09,865 | INFO | [TASK:open_close_test] state=RETRY
+2026-05-09 17:35:09,865 | WARNING | [TASK:open_close_test] retry 1/1: wechat_icon not found
+2026-05-09 17:35:09,890 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173509_open_close_test_retry_1.png
+2026-05-09 17:35:09,890 | INFO | [TASK:open_close_test] result=SUCCESS, msg=retry from NAVIGATE
+2026-05-09 17:35:09,891 | INFO | [TASK:open_close_test] state=NAVIGATE
+2026-05-09 17:35:10,020 | INFO | [TEMPLATE] wechat_icon best_score=0.613, threshold=0.780
+2026-05-09 17:35:10,134 | INFO | [TEMPLATE] wechat_inside best_score=0.119, threshold=0.780
+2026-05-09 17:35:10,135 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:10,156 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173510_wechat_icon_not_found.png
+2026-05-09 17:35:10,156 | INFO | [TASK:open_close_test] result=RETRY, msg=wechat_icon not found
+2026-05-09 17:35:10,156 | INFO | [TASK:open_close_test] state=RETRY
+2026-05-09 17:35:10,156 | WARNING | [TASK:open_close_test] retry 2/1: wechat_icon not found
+2026-05-09 17:35:10,176 | INFO | [CAPTURE] debug frame saved=C:\Users\hppav\Desktop\rok_code\rok_auto_v2\logs\screenshots\20260509_173510_open_close_test_retry_2.png
+2026-05-09 17:35:10,176 | INFO | [TASK:open_close_test] result=FATAL, msg=max retry exceeded: wechat_icon not found
+2026-05-09 17:35:10,176 | INFO | [TASK:open_close_test] state=FAILED
+2026-05-09 17:35:10,176 | INFO | [TASK:open_close_test] finished=FAILED
+2026-05-09 17:35:10,176 | INFO | [GLOBAL] task=open_close_test, result=FAILED
+2026-05-09 17:35:10,176 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:10,308 | INFO | [TEMPLATE] wechat_icon best_score=0.613, threshold=0.780
+2026-05-09 17:35:10,422 | INFO | [TEMPLATE] wechat_inside best_score=0.119, threshold=0.780
+2026-05-09 17:35:10,422 | INFO | [RECOGNIZER] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:10,423 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:10,423 | INFO | [GLOBAL] scene=UNKNOWN, conf=0.000, elements=[]
+2026-05-09 17:35:10,423 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:10,423 | INFO | [GLOBAL] state=IDLE
+2026-05-09 17:35:10,423 | INFO | [ACTION] wait 2.00s reason=global idle
+2026-05-09 17:35:12,424 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:12,540 | INFO | [TEMPLATE] wechat_icon best_score=1.000, threshold=0.780
+2026-05-09 17:35:12,655 | INFO | [TEMPLATE] wechat_inside best_score=0.087, threshold=0.780
+2026-05-09 17:35:12,655 | INFO | [RECOGNIZER] scene=HOME_SCREEN, conf=1.000, elements=['wechat_icon:1.00']
+2026-05-09 17:35:12,656 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:12,656 | INFO | [GLOBAL] scene=HOME_SCREEN, conf=1.000, elements=['wechat_icon']
+2026-05-09 17:35:12,656 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:12,656 | INFO | [GLOBAL] state=IDLE
+2026-05-09 17:35:12,656 | INFO | [ACTION] wait 2.00s reason=global idle
+2026-05-09 17:35:14,657 | INFO | [GLOBAL] state=CAPTURE_SCREEN
+2026-05-09 17:35:14,783 | INFO | [TEMPLATE] wechat_icon best_score=1.000, threshold=0.780
+2026-05-09 17:35:14,894 | INFO | [TEMPLATE] wechat_inside best_score=0.087, threshold=0.780
+2026-05-09 17:35:14,895 | INFO | [RECOGNIZER] scene=HOME_SCREEN, conf=1.000, elements=['wechat_icon:1.00']
+2026-05-09 17:35:14,895 | INFO | [GLOBAL] state=DETECT_SCENE
+2026-05-09 17:35:14,896 | INFO | [GLOBAL] scene=HOME_SCREEN, conf=1.000, elements=['wechat_icon']
+2026-05-09 17:35:14,896 | INFO | [GLOBAL] state=SELECT_TASK
+2026-05-09 17:35:14,896 | INFO | [SCHEDULER] selected task=open_close_test
+2026-05-09 17:35:14,896 | INFO | [GLOBAL] state=RUN_TASK
+2026-05-09 17:35:14,896 | INFO | [TASK:open_close_test] state=PRECHECK
+2026-05-09 17:35:14,896 | INFO | [TASK:open_close_test] result=SUCCESS, msg=precheck passed
+2026-05-09 17:35:14,896 | INFO | [TASK:open_close_test] state=NAVIGATE
+2026-05-09 17:35:15,006 | INFO | [TEMPLATE] wechat_icon best_score=1.000, threshold=0.780
+2026-05-09 17:35:15,110 | INFO | [TEMPLATE] wechat_inside best_score=0.087, threshold=0.780
+2026-05-09 17:35:15,111 | INFO | [RECOGNIZER] scene=HOME_SCREEN, conf=1.000, elements=['wechat_icon:1.00']
+2026-05-09 17:35:15,112 | INFO | [TASK:open_close_test] result=SUCCESS, msg=wechat_icon found conf=1.000, center=(806, 377)
+2026-05-09 17:35:15,112 | INFO | [TASK:open_close_test] state=EXECUTE
+2026-05-09 17:35:15,112 | INFO | [ACTION] tap_detection name=wechat_icon, conf=1.000, center=(806,377), reason=open wechat
+2026-05-09 17:35:15,112 | INFO | [ACTION] tap client=(806,377) screen=(1018,593) reason=open wechat
+2026-05-09 17:35:15,159 | INFO | [ACTION] wait 3.00s reason=wait wechat open
+2026-05-09 17:35:18,160 | INFO | [TASK:open_close_test] result=SUCCESS, msg=wechat icon clicked
+2026-05-09 17:35:18,160 | INFO | [TASK:open_close_test] state=VERIFY
+2026-05-09 17:35:18,279 | INFO | [TEMPLATE] wechat_icon best_score=0.657, threshold=0.780
+2026-05-09 17:35:18,389 | INFO | [TEMPLATE] wechat_inside best_score=1.000, threshold=0.780
+2026-05-09 17:35:18,390 | INFO | [RECOGNIZER] scene=APP_OPEN, conf=1.000, elements=['wechat_inside:1.00']
+2026-05-09 17:35:18,391 | INFO | [TASK:open_close_test] wechat opened conf=1.000
+2026-05-09 17:35:18,391 | INFO | [ACTION] press key=esc, times=3, reason=close app by ESC
+2026-05-09 17:35:19,997 | INFO | [ACTION] press key=home, times=1, reason=return home
+2026-05-09 17:35:20,331 | INFO | [ACTION] wait 1.20s reason=after close_by_escape
+2026-05-09 17:35:21,532 | INFO | [TASK:open_close_test] result=SUCCESS, msg=wechat opened and close keys sent
+2026-05-09 17:35:21,532 | INFO | [TASK:open_close_test] state=VERIFY
+2026-05-09 17:35:21,649 | INFO | [TEMPLATE] wechat_icon best_score=1.000, threshold=0.780
+2026-05-09 17:35:21,760 | INFO | [TEMPLATE] wechat_inside best_score=0.087, threshold=0.780
+2026-05-09 17:35:21,760 | INFO | [RECOGNIZER] scene=HOME_SCREEN, conf=1.000, elements=['wechat_icon:1.00']
+2026-05-09 17:35:21,761 | INFO | [TASK:open_close_test] result=SUCCESS, msg=wechat opened and closed successfully
+2026-05-09 17:35:21,762 | INFO | [TASK:open_close_test] state=SUCCESS
+2026-05-09 17:35:21,762 | INFO | [TASK:open_close_test] finished=SUCCESS
+2026-05-09 17:35:21,762 | INFO | [GLOBAL] task=open_close_test, result=SUCCESS
+2026-05-09 17:35:21,762 | INFO | [GLOBAL] state=STOPPED
+2026-05-09 17:35:21,772 | INFO | [CAPTURE] dxcam stopped
+2026-05-09 17:35:21,772 | INFO | [GLOBAL] stopped

@@ -1,0 +1,18 @@
+{
+  "_comment": "模板配置。path 相对于项目根目录。roi 是客户区比例坐标：[x1, y1, x2, y2]。",
+  "overlay_dir": "logs/overlays",
+  "templates": {
+    "wechat_icon": {
+      "path": "assets/templates/wechat_icon.png",
+      "threshold": 0.78,
+      "roi": [0.0, 0.0, 1.0, 1.0],
+      "scales": [0.9, 1.0, 1.1]
+    },
+    "wechat_inside": {
+      "path": "assets/templates/wechat_inside.png",
+      "threshold": 0.78,
+      "roi": [0.0, 0.0, 1.0, 1.0],
+      "scales": [0.9, 1.0, 1.1]
+    }
+  }
+}

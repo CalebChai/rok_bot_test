@@ -1,0 +1,7 @@
+{
+  "_comment": "ROK 建筑坐标占位。当前微信最小闭环不使用。后续做训练任务时再校准。",
+  "barracks": { "x_ratio": 0.42, "y_ratio": 0.58 },
+  "archery_range": { "x_ratio": 0.48, "y_ratio": 0.55 },
+  "stable": { "x_ratio": 0.55, "y_ratio": 0.57 },
+  "siege_workshop": { "x_ratio": 0.62, "y_ratio": 0.60 }
+}
